@@ -13,6 +13,6 @@
 
 ## 🇧🇷 Português
 
-Projeto da disciplina de Desenvolvimento de Games 2024 – UNIFESP SJC. Primeiro projeto de jogo do grupo, no formato 2D *shoot and run* baseado em Metal Slug e Contra, feito na Unity 6 (6000.0.24f1).
+Projeto da disciplina de Desenvolvimento de Games 2024, UNIFESP SJC. Primeiro projeto de jogo do grupo, no formato 2D *shoot and run* baseado em Metal Slug e Contra, feito na Unity 6 (6000.0.24f1).
 
 * Sprites autorais foram criados utilizando o [Piskel](https://www.piskelapp.com/) e [pixilart.com](https://www.pixilart.com/)
